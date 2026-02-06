@@ -1,0 +1,13 @@
+{
+  "name": "text-visualizations",
+  "description": "5 ASCII visualization skills and 3 ops commands for flowcharts, architecture diagrams, state machines, cheatsheets, and retrospectives",
+  "version": "1.0.0",
+  "author": {
+    "name": "TJ Boudreaux",
+    "url": "https://github.com/tjboudreaux"
+  },
+  "homepage": "https://github.com/tjboudreaux/cc-plugin-text-visualizations",
+  "repository": "https://github.com/tjboudreaux/cc-plugin-text-visualizations",
+  "license": "MIT",
+  "keywords": ["visualization", "ascii-art", "diagrams", "flowcharts", "architecture", "state-machines", "retrospectives", "standups"]
+}

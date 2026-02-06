@@ -1,0 +1,21 @@
+{
+  "name": "text-visualizations-marketplace",
+  "owner": {
+    "name": "TJ Boudreaux",
+    "email": "tj@tjboudreaux.com"
+  },
+  "metadata": {
+    "description": "Text Visualization Skills for Claude Code - ASCII diagrams, flowcharts, and ops commands",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "text-visualizations",
+      "source": "./",
+      "description": "5 ASCII visualization skills and 3 ops commands for flowcharts, architecture diagrams, state machines, cheatsheets, and retrospectives",
+      "version": "1.0.0",
+      "category": "productivity",
+      "tags": ["visualization", "ascii", "diagrams", "ops"]
+    }
+  ]
+}
